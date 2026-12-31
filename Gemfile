@@ -4,7 +4,7 @@ ruby '~> 3.3.0'
 
 gem 'rails', '~> 7.2.3', '>= 7.2.3.1'
 # Use Puma as the app server
-gem 'puma', '~> 7.2', '>= 7.2.1'
+gem 'puma', '~> 7.2'
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin AJAX possible
 gem 'rack-cors', '~> 2.0'

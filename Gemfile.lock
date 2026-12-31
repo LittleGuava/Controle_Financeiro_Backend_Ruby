@@ -154,7 +154,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -194,7 +194,7 @@ GEM
     prism (2.1.0-x86_64-darwin)
     prism (2.1.0-x86_64-linux-gnu)
     prism (2.1.0-x86_64-linux-musl)
-    puma (7.2.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.8)
@@ -317,7 +317,7 @@ DEPENDENCIES
   faker (~> 3.4)
   mysql2 (~> 0.5)
   pg (~> 1.5)
-  puma (~> 7.2, >= 7.2.1)
+  puma (~> 7.2)
   rack-cors (~> 2.0)
   rails (~> 7.2.3, >= 7.2.3.1)
   rails-i18n (~> 7.0)
